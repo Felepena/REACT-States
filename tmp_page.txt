@@ -1,0 +1,24 @@
+"use client";
+import Airportcard from "@/app/component/airportcard/airportcard";
+import { UserProfile } from "@/app/component/userprofile";
+
+export default function Home() {
+  return (
+    <div>
+      <div className="row" style={{justifyContent:'flex-end'}}>
+        <UserProfile name="Samwise Gamgee" job="Pilot" profilepicture="/profile.png" />
+      </div>
+
+      <h1 className="heading">Oblíbená letiště</h1>
+      <div className="card" style={{justifyContent:'center', padding:'40px'}}>
+        <span className="muted">Zatím jste nic nepřidali do oblíbených</span>
+      </div>
+
+
+
+      <div className="spacer" />
+      <h1 className="heading">Všechny letiště</h1>
+      <Airportcard />
+    </div>
+  );
+}
